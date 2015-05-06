@@ -72,13 +72,14 @@ As linhas de base do projeto serão definidas ao final de cada sprint. Sendo que
 ## 3.2 Configuração e Mudança de Controle
 
 ### 3.2.1 Processo de Requerimento por Mudanças e Aprovação
-[Descreva o processo em que problemas e mudanças são submetidas, revistas e descartadas.]
-
-### 3.2.2 Conselho de Controle de Mudanças (CCB)
 
 Os requerimentos de mudança serão feitos através de issues, criadas no repositório do projeto que se encontra no GitHub. As issues deverão conter labels, que especificam seu tipo (prioridade, nível de dificuldade, se é bug, funcionalidade, etc), quem será responsável por ela e a descrição da issue (qual seu objetivo). Podendo também conter algum link que ajude na resolução da issue.
 Para a issue ser aprovada, deverá ser feito um pull request, onde será feita uma avaliação, se esse for aprovado, será feito o merge. Se não, será comentado o porque do pull request não ter sido aceito, para que sejam feitas as correções solicitadas.
 Quando o pull request for aceito, a issue deverá ser fechada. Será criada uma branch para cada requerimento de mudança.
+
+### 3.2.2 Conselho de Controle de Mudanças (CCB)
+
+[Descreva os membros do CCB e os procedimentos para processar solicitações de mudança e aprovações a serem seguidos pelo CCB.]
 
 ## 3.3 Configuração do Status da Conta
 
