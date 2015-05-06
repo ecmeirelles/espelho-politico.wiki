@@ -55,9 +55,8 @@ As ferramentas de comunicação são:
 [Descreve como artefatos do projeto ou do produto devem ser nomeados, marcados e numerados. O esquema de identificação precisa cobrir hardware, software de sistemas, produtos Commercial-Off-The-Shelf (COTS) e todos os artefatos de desenvolvimento da aplicação listados na estrutura de diretórios do produto; por exemplo, planos, modelos, componentes, softwares de teste, resultados e dados, executáveis, etc.]
 
 ### 3.1.2 Linhas de base do projeto
-[Linhas de base provêm um padrão oficial em que o trabalho subsequente é baseado e onde apenas mudanças autorizadas são feitas.
-Descreva em que pontos durante o ciclo de vida do projeto as linhas de base devem ser estabelecidas. As linhas de base mais comuns podem estar no fim das fases de Concepção, Elaboração, Construção e fases de Transição. Linhas de base podem ser também geradas no fim das iterações dentro de cada fase ou até mais frequentemente..
-Descreva quem autoriza uma linha de base e o que ela contém.]
+
+As linhas de base do projeto serão definidas ao final de cada sprint. Sendo que cada sprint terá a duração de 15 dias. Elas poderão ser autorizadas pelos integrantes da equipe.
 
 ## 3.2 Configuração e Mudança de Controle
 
