@@ -67,7 +67,7 @@ A aprovação do documento é dada pelo membro da equipe responsável pelo artef
 
 ### 3.1.2 Linhas de base do projeto
 
-As linhas de base do projeto serão definidas ao final de cada sprint. Sendo que cada sprint terá a duração de 15 dias. Elas poderão ser autorizadas pelos integrantes da equipe.
+As linhas de base do projeto serão definidas ao final de cada sprint. Sendo que cada sprint terá a duração de 7 dias. Elas poderão ser autorizadas pelos integrantes da equipe.
 
 ## 3.2 Configuração e Mudança de Controle
 
@@ -99,16 +99,13 @@ Relatórios são usados para acessar a "qualidade do produto" a qualquer hora do
 
 Para a melhor realização deste projeto preve-se a finalização de cada marco nas seguintes datas:
 
-(13.05) Sprint 1 - Integração contínua: Travis e Jenkins
-(20.05) Sprint 2 - Build: Chef
-(27.05) Sprint 3 - Mais build: Vagrant
-(03.06) Sprint 4 - Construção de Pacotes RPM ou DEB
-(10.06) Release 1 - Verificação do Andamento dos projetos
-(17.06) Release 2 -Apresentação Final
+* (13.05) Sprint 1 - Integração contínua: Travis e Jenkins
+* (20.05) Sprint 2 - Build: Chef
+* (27.05) Sprint 3 - Mais build: Vagrant
+* (03.06) Sprint 4 - Construção de Pacotes RPM ou DEB
+* (10.06) Release 1 - Verificação do Andamento dos projetos
+* (17.06) Release 2 -Apresentação Final
 
 # 5. Treinamento e Recursos
 
 Os recursos e treinamentos serão adquiridos durante a ministração das aulas da disciplina de Gerência de Configuração de Software ofertada pela UnB.
-
-# 6. Controle de Subcontratante e Vendedor de Software
-[Descreva como o desenvolvimento de software externo ao ambiente do projeto será incorporado..]
