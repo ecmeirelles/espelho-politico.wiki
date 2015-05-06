@@ -52,7 +52,18 @@ As ferramentas de comunicação são:
 
 ## 3.1 Configuração da Identificação
 ### 3.1.1 Métodos de identificação
-[Descreve como artefatos do projeto ou do produto devem ser nomeados, marcados e numerados. O esquema de identificação precisa cobrir hardware, software de sistemas, produtos Commercial-Off-The-Shelf (COTS) e todos os artefatos de desenvolvimento da aplicação listados na estrutura de diretórios do produto; por exemplo, planos, modelos, componentes, softwares de teste, resultados e dados, executáveis, etc.]
+
+Os artefatos devem ser nomeados da seguinte maneira:
+<NOME-PROJETO>_<SIGLA_ARTEFATO>.<EXTENSÃO>
+
+Exemplo: ESPELHO-POLÍTICO_PGC.pdf
+
+As siglas dos artefatos encontram-se abaixo:
+* PGC - Plano de Gerência de Configuração
+* BLD - Builds do Sistema
+* RLF - Relatório Final
+
+A aprovação do documento é dada pelo membro da equipe responsável pelo artefato em questão através de uma revisão do artefato.
 
 ### 3.1.2 Linhas de base do projeto
 
