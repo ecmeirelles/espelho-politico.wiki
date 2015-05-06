@@ -28,7 +28,7 @@ As próximas seções deste documento estão divididas da seguinte maneira:
 
 ## 2.1 Papéis e Responsabilidades
 
-A equipe é formada pelas alunas Ana Carolina Lopes e Elaine Cristina Meirelles da Universidade de Brasília. As mesmas realizarão todos os papéis previstos para uma Gerência de Configuração, como: gerente de configuração, gerente de controle de mudança e desenvolvedor, o que incluem as responsabilidades de estabelecer políticas de gerência de configuração, escrever plano de gerência de configuração, configurar ambiente de gerência de configuração, criar e promover _baselines_, estabelecer processo de controle de mudanças, enviar, revisar e atualizar solicitação de mudança e seguir os padrões e procedimentos definidos no Plano de Gerência de Configuração.
+A equipe é formada pelas alunas Ana Carolina Lopes da Silva e Elaine Cristina Meirelles da Universidade de Brasília. As mesmas realizarão todos os papéis previstos para uma Gerência de Configuração, como: gerente de configuração, gerente de controle de mudança e desenvolvedor, o que incluem as responsabilidades de estabelecer políticas de gerência de configuração, escrever plano de gerência de configuração, configurar ambiente de gerência de configuração, criar e promover _baselines_, estabelecer processo de controle de mudanças, enviar, revisar e atualizar solicitação de mudança e seguir os padrões e procedimentos definidos no Plano de Gerência de Configuração.
 
 ## 2.2  Ferramentas, Ambiente e Infra-estrutura
 
