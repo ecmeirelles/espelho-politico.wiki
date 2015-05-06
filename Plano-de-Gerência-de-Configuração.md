@@ -100,7 +100,8 @@ Relatórios são usados para acessar a "qualidade do produto" a qualquer hora do
 Os marcos serão definidos de acordo com as entregas definidas no plano de ensino da disciplina. Sendo um previsto para os dias 10 ou 17/06/2015 e o outro para o dia 1/07/2015.
 
 # 5. Treinamento e Recursos
-[Descreva as ferramentas de software, pessoal e treinamento requerido para implementar e especificar as atividades da gerência de configuração.]
+
+Os recursos e treinamentos serão adquiridos durante a ministração das aulas da disciplina de Gerência de Configuração de Software ofertada pela UnB.
 
 # 6. Controle de Subcontratante e Vendedor de Software
 [Descreva como o desenvolvimento de software externo ao ambiente do projeto será incorporado..]
