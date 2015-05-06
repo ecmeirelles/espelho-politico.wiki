@@ -84,8 +84,8 @@ Quando o pull request for aceito, a issue deverá ser fechada. Será criada uma 
 ## 3.3 Configuração do Status da Conta
 
 ### 3.3.1 Mídia de Armazenamento do Projeto e Processo de Entrega
-[Descreva políticas de retenção e back-up, desastre e planos de recuperação. Descreva também como a mídia será guardada - online, offline, tipo da mídia e formato.
-O processo de entrega deve descrever o que está nessa entrega, para quem será entregue e se há problemas conhecido e qualquer instrução de instalação.]
+
+Uma vez por semana será feito um backup da versão mais recente ou estável do projeto na máquina das integrantes da equipe.
 
 ### 3.3.2 Relatórios e Auditorias
 [Descreva o conteúdo, formato e propósito dos relatórios pedidos e configuração de auditorias.
@@ -96,7 +96,8 @@ Relatórios são usados para acessar a "qualidade do produto" a qualquer hora do
 · Tendência (Relatórios baseados em tempo e contagem): Qual é o número acumulado de defeitos encontrados e consertados durante um tempo? Qual a razão de defeitos descobertos e consertados? Qual é o "quality gap" em termos de defeitos abertos versus fechados? Qual o tempo médio de resolução de defeitos?]
 
 # 4. Milestones
-[Identifique os milestones internos e do cliente relacionados com o esforço de gerência de configuração do projeto ou produto. Esta seção deve incluir detalhes de quando o plano deve ser atualizado.]
+
+Os marcos serão definidos de acordo com as entregas definidas no plano de ensino da disciplina. Sendo um previsto para os dias 10 ou 17/06/2015 e o outro para o dia 1/07/2015.
 
 # 5. Treinamento e Recursos
 [Descreva as ferramentas de software, pessoal e treinamento requerido para implementar e especificar as atividades da gerência de configuração.]
