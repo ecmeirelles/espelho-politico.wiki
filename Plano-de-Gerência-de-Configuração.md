@@ -15,15 +15,6 @@ Este Plano de Gerenciamento de Configuração destina-se aos membros da equipe r
     
 * _Template_ do Plano de Gerência de Configuração do _Rational Unified Process_.
 
-## 1.4 Visão Geral
-
-As próximas seções deste documento estão divididas da seguinte maneira:
-* Na seção 2 são relacionados os papéis, as responsabilidades das atividades e as ferramentas dentro da Gerência de Configuração.
-* Na seção 3 é demonstrado como será a criação e o controle das _Baselines_.
-* Na seção 4 são mostrados os detalhes sobre o tempo de atualização do Plano de Gerenciamento de Configuração.
-* Na seção 5 há a descrição das ferramentas de software, o pessoal e o treinamento necessários para implementar as atividades de Controle de Mudanças especificadas.
-* Na seção 6 é descrito a forma pela qual o software desenvolvido fora do ambiente do projeto será incorporado.
-
 # 2. Gerenciamento da Configuração do Software
 
 ## 2.1 Papéis e Responsabilidades
@@ -35,14 +26,12 @@ A equipe é formada pelas alunas Ana Carolina Lopes da Silva e Elaine Cristina M
 As ferramentas a serem utilizadas na gerência de configuração são:
 * **Git**: Realizar o controle de versão 
 * **GitHub**: Realizar a hospedagem web/online do projeto
-* **Wiki**: Realizar a documentação do projeto
+* **Wiki (GitHub e Wikiversidade)**: Realizar a documentação do projeto
 
 As ferramentas do ambiente de desenvolvimento são:
 * **Ubuntu 14.04 LTS**: Sistema operacional
-* **Gantter**: Cronograma
-* **Wiki e LibreOffice Writer**: Editores de texto
+* **LibreOffice Writer**: Editores de texto
 * **Sublime Text**: Plataforma de desenvolvimento (linguagem: Ruby on Rails)
-* **MySQL**: Banco de dados
 
 As ferramentas de comunicação são:
 * Slack
@@ -65,9 +54,9 @@ As siglas dos artefatos encontram-se abaixo:
 
 A aprovação do documento é dada pelo membro da equipe responsável pelo artefato em questão através de uma revisão do artefato.
 
-### 3.1.2 Linhas de base do projeto
+### 3.1.2 _Baselines_ do projeto
 
-As linhas de base do projeto serão definidas ao final de cada sprint. Sendo que cada sprint terá a duração de 7 dias. Elas poderão ser autorizadas pelos integrantes da equipe.
+As _baselines_ do projeto serão definidas ao final de cada sprint. Sendo que cada sprint terá a duração de 7 dias. Elas poderão ser autorizadas pelos integrantes da equipe.
 
 ## 3.2 Configuração e Mudança de Controle
 
@@ -77,23 +66,11 @@ Os requerimentos de mudança serão feitos através de issues, criadas no reposi
 Para a issue ser aprovada, deverá ser feito um pull request, onde será feita uma avaliação, se esse for aprovado, será feito o merge. Se não, será comentado o porque do pull request não ter sido aceito, para que sejam feitas as correções solicitadas.
 Quando o pull request for aceito, a issue deverá ser fechada. Será criada uma branch para cada requerimento de mudança.
 
-### 3.2.2 Conselho de Controle de Mudanças (CCB)
-
-[Descreva os membros do CCB e os procedimentos para processar solicitações de mudança e aprovações a serem seguidos pelo CCB.]
-
 ## 3.3 Configuração do Status da Conta
 
 ### 3.3.1 Mídia de Armazenamento do Projeto e Processo de Entrega
 
 Uma vez por semana será feito um backup da versão mais recente ou estável do projeto na máquina das integrantes da equipe.
-
-### 3.3.2 Relatórios e Auditorias
-[Descreva o conteúdo, formato e propósito dos relatórios pedidos e configuração de auditorias.
-Relatórios são usados para acessar a "qualidade do produto" a qualquer hora do ciclo de vida do projeto ou produto. Relatando defeitos baseados em requerimentos de mudança podem ser úteis indicadores de qualidade e, desse modo, alertar gerência e desenvolvedores para áreas críticas do desenvolvimento. Defeitos são classificados geralmente por criticidade (alta, média e baixa) e podem ser reportados das seguintes bases:
-
-· Ágeis (Relatórios baseados em tempo): Por quanto tempo os defeitos de vários tipos ficaram abertos? Qual é o "lag time" de quando um defeito é encontrado e quando ele é consertado?
-· Distribuição (Relatórios baseados em contagem): Quantos defeitos há nas várias categorias por proprietário, prioritade e estado de conserto?
-· Tendência (Relatórios baseados em tempo e contagem): Qual é o número acumulado de defeitos encontrados e consertados durante um tempo? Qual a razão de defeitos descobertos e consertados? Qual é o "quality gap" em termos de defeitos abertos versus fechados? Qual o tempo médio de resolução de defeitos?]
 
 # 4. Milestones
 
@@ -101,8 +78,8 @@ Para a melhor realização deste projeto preve-se a finalização de cada marco 
 
 * (13.05) Sprint 1 - Integração contínua: Travis e Jenkins
 * (20.05) Sprint 2 - Build: Chef
-* (27.05) Sprint 3 - Mais build: Vagrant
-* (03.06) Sprint 4 - Construção de Pacotes RPM ou DEB
+* (27.05) Sprint 3 - Build: Vagrant
+* (03.06) Sprint 4 - Refatoração (se necessário)
 * (10.06) Release 1 - Verificação do Andamento dos projetos
 * (17.06) Release 2 -Apresentação Final
 
