@@ -32,13 +32,21 @@ A equipe é formada pelas alunas Ana Carolina Lopes e Elaine Cristina Meirelles 
 
 ## 2.2  Ferramentas, Ambiente e Infra-estrutura
 
-[Descreva o ambiente computacional e as ferramentas de software que serão usadas no preenchimento das funções de Gerência de Configuração através do ciclo de vida do produto ou do projeto.
-Descreva as ferramentas e procedimentos requeridos usados para os itens de configuração de controle de versão gerados através do ciclo de vida do projeto ou do produto.
-Problemas relacionados com o ambiente de Gerência de configuração incluem:
+As ferramentas a serem utilizadas na gerência de configuração são:
+* **Git**: Realizar o controle de versão 
+* **GitHub**: Realizar a hospedagem web/online do projeto
+* **Wiki**: Realizar a documentação do projeto
 
-· dados do tamanho do produto antecipados
-· distribuição do time do produto
-· localização física dos servidores e máquinas clientes]
+As ferramentas do ambiente de desenvolvimento são:
+* **Ubuntu 14.04 LTS**: Sistema operacional
+* **Gantter**: Cronograma
+* **Wiki e LibreOffice Writer**: Editores de texto
+* **Sublime Text**: Plataforma de desenvolvimento (linguagem: Ruby on Rails)
+* **MySQL**: Banco de dados
+
+As ferramentas de comunicação são:
+* Slack
+* Trello
 
 # 3. O Programa de Gerência de Configuração
 
