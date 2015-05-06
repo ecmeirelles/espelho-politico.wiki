@@ -97,7 +97,14 @@ Relatórios são usados para acessar a "qualidade do produto" a qualquer hora do
 
 # 4. Milestones
 
-Os marcos serão definidos de acordo com as entregas definidas no plano de ensino da disciplina. Sendo um previsto para os dias 10 ou 17/06/2015 e o outro para o dia 1/07/2015.
+Para a melhor realização deste projeto preve-se a finalização de cada marco nas seguintes datas:
+
+(13.05) Sprint 1 - Integração contínua: Travis e Jenkins
+(20.05) Sprint 2 - Build: Chef
+(27.05) Sprint 3 - Mais build: Vagrant
+(03.06) Sprint 4 - Construção de Pacotes RPM ou DEB
+(10.06) Release 1 - Verificação do Andamento dos projetos
+(17.06) Release 2 -Apresentação Final
 
 # 5. Treinamento e Recursos
 
