@@ -11,16 +11,13 @@ Sendo assim, serão detalhados o cronograma de atividades, todos os recursos nec
 
 Este Plano de Gerenciamento de Configuração destina-se aos membros da equipe responsáveis pelo desenvolvimento do projeto do Espelho Político, realizado inicialmente nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos de Software da Universidade de Brasília, que continua em andamento atualmente, e abrange todo o controle e gerenciamento da configuração do projeto. 
 
-## 1.3 Definições, Acrônimos e Abreviações
-[Este assunto provém as definições para todos os termos, acrônimos e abreviações requeridas para interpretação do Plano de Gerência de Configuração. Esta informação deve ser referenciada pelo glossário do projeto.]
-
-## 1.4 Referências
+## 1.3 Referências
     
 * _Template_ do Plano de Gerência de Configuração do _Rational Unified Process_.
 
-## 1.5 Visão Geral
+## 1.4 Visão Geral
 
-As próximas seções deste documento estão divididas das seguintes maneiras:
+As próximas seções deste documento estão divididas da seguinte maneira:
 * Na seção 2 são relacionados os papéis, as responsabilidades das atividades e as ferramentas dentro da Gerência de Configuração.
 * Na seção 3 é demonstrado como será a criação e o controle das _Baselines_.
 * Na seção 4 são mostrados os detalhes sobre o tempo de atualização do Plano de Gerenciamento de Configuração.
@@ -29,10 +26,12 @@ As próximas seções deste documento estão divididas das seguintes maneiras:
 
 # 2. Gerenciamento da Configuração do Software
 
-## 2.1 Organização, Responsibidades e interfaces
-[Descreva quem será o responsável pela realização das várias atividades de Gerenciamento da Configuração descritas na Disciplina do Processo de Gerência de Configuração.]
+## 2.1 Papéis e Responsabilidades
+
+A equipe é formada pelas alunas Ana Carolina Lopes e Elaine Cristina Meirelles da Universidade de Brasília. As mesmas realizarão todos os papéis previstos para uma Gerência de Configuração, como: gerente de configuração, gerente de controle de mudança e desenvolvedor, o que incluem as responsabilidades de estabelecer políticas de gerência de configuração, escrever plano de gerência de configuração, configurar ambiente de gerência de configuração, criar e promover _baselines_, estabelecer processo de controle de mudanças, enviar, revisar e atualizar solicitação de mudança e seguir os padrões e procedimentos definidos no Plano de Gerência de Configuração.
 
 ## 2.2  Ferramentas, Ambiente e Infra-estrutura
+
 [Descreva o ambiente computacional e as ferramentas de software que serão usadas no preenchimento das funções de Gerência de Configuração através do ciclo de vida do produto ou do projeto.
 Descreva as ferramentas e procedimentos requeridos usados para os itens de configuração de controle de versão gerados através do ciclo de vida do projeto ou do produto.
 Problemas relacionados com o ambiente de Gerência de configuração incluem:
